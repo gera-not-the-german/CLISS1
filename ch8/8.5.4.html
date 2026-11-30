@@ -16,12 +16,12 @@
         }else{alert("username format is incorrect!"); return false};
         
         //email check (ps   /^[^\s@]+@[^\s@]+\.[^\s@]+$/    is stolen from somewhere because glorb characters dont work apparantly )
-        let em = document.getElementById("email").value;
-        let checkmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        /*let em = document.getElementById("email").value;
+        let checkmail = ;
         if(em===checkmail){
           console.log("email ok")
           checknum++
-        }else{alert("email format is incorrect!"); return false};
+        }else{alert("email format is incorrect!"); return false};*/
 
         //phone length check
         let number = document.getElementById("phone").value.length;
@@ -47,7 +47,7 @@
         
 
 
-        if(checknum===5){
+        if(checknum===4){
           return true;
         }else{return false;}
 
