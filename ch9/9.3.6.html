@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>9.3.6 login</h1>
+    <p id="err"></p>
+    <br>
+    <p>username:</p>
+    <input type="text" id="uname">
+    <br>
+    <p>password:</p>
+    <input type="password" id="passwd">
+
+    <button onclick="run">submit</button>
+
+    <script>
+        function chk(unamelen,passwdlen){
+            if(unamelen>=9 && unamelen<=10){
+                return "valid"
+            }else{return "error try again"}
+        }
+        function run(){
+            let uname = document.getElementById("uname").length;
+            let passwd = document.getElementById("passwd").length;
+            let run = chk(uname,passwd);
+            document.getElementById("err").innerText = run;
+        }
+        
+    </script>
+</body>
+</html>

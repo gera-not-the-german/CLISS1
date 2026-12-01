@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>9.3.4</h1>
+    <script>
+        function leapchk(y){
+            if(y%4===0 && y%100===0 && y%400===0){
+                return "leap year"
+            }else{return "nah"}
+        }
+        let run = leapchk(2000)
+        console.log(run)
+    </script>
+</body>
+</html>

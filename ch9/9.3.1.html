@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>9.3.1</h1>
+    <script>
+
+        function tripple(a){
+            return a*3;
+        }
+        let out_tripple = tripple(6)
+        console.log(out_tripple)
+
+        function even(a){
+            if(a%2===0){
+                return "even"
+            }
+            else{
+                return "odd"
+            }
+        }
+        let out_even = even(5)
+        console.log(out_even)
+
+        function convert(a){
+            return a*60
+        }
+        let out_convert = convert(5)
+        console.log(out_convert)
+
+        function divide(x,y){
+            if(y%x===0){
+                return true
+            }
+            else{return false}
+        }
+        let out_divide = divide(10,50)
+        console.log(out_divide)
+
+        function salePrice(orgpr,discpr){
+            let perc = discpr/100
+            return orgpr-orgpr*perc
+        }
+        let out_discount = salePrice(200,25)
+        console.log(out_discount)
+    </script>
+</body>
+</html>

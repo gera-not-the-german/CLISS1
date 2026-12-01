@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>9.3.3</h1>
+    <script>
+        function chkorder(a,b,c,d){
+            if(b>a && c>b && d>c){
+                return "increasing"
+            }
+            else if(a>b && b>c && c>d){
+                return "decreasing"
+            }
+            else if((a+b+c+d)/4===a){
+                return "equal"
+            }
+            else{
+                return "random"
+            }
+        }
+        let run = chkorder(1,2,3,4)
+        console.log(run)
+    </script>
+</body>
+</html>
