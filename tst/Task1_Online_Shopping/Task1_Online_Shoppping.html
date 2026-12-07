@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang=en>
+
+<head>
+    <title>
+        Task 1: Online shopping
+    </title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>
+        Online shopping website
+    </h1>
+    <div>
+
+        <div>
+            <label>Item price:</label><input type="text" id="itemPriceInput"> <button id="addBtn">Add</button><br><br>
+            <label>Credit limit: </label><input type="text" id="creditLimitInput"> <button id="checkBtn">Check</button>
+            <h2 id="message">Here is the message written that should be displayed. </h2>
+        </div>
+
+    </div>
+
+
+    <script>
+        "use strict";
+        //start coding here ...
+        let current_limit;
+        let total_price = 0;
+
+        function add() {
+            let price_input = parseFloat(document.getElementById("itemPriceInput").value);
+            total_price = total_price+price_input;
+            document.getElementById("message").innerText = "total price is "+total_price+"$"
+        }
+
+        function check() {
+            current_limit = document.getElementById("creditLimitInput").value;
+            let nancheck = isNaN(current_limit);
+            if(total_price>current_limit){
+                document.getElementById("message").innerText = "price too high to broke aah cant afford it. limit: "+current_limit+" total price is "+total_price+"$"
+                document.getElementById("message").style.color = "red"
+            }
+            else if(nancheck===true){
+                document.getElementById("message").innerText = "enter a valid limit"
+                document.getElementById("message").style.color = "black"
+            }
+            else{
+                current_limit = current_limit - total_price;
+                document.getElementById("message").innerText = "charged. your new limit is: "+current_limit+"$ total price is "+total_price+"$"
+                document.getElementById("message").style.color = "green"
+            }
+        }
+
+        document.getElementById("addBtn").addEventListener("click", add);
+        document.getElementById("checkBtn").addEventListener("click", check);
+    </script>
+</body>
+
+</html>
